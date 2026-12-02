@@ -102,10 +102,10 @@ The workbook is built on three linked tables:
 ![Sales Trend](screenshots/Screenshot%202026-12-02%20at%2015.01.33.png)
 
 ### Sales by Country
-![Country Sales](screenshots/03-country-sales.png)
+![Sales by Country](screenshots/Screenshot%202026-12-02%20at%2015.03.11.png)
 
 ### Top 5 Customers
-![Top 5 Customers](screenshots/04-top-5-customers.png)
+![Top 5 Customers](screenshots/Screenshot%202026-12-02%20at%2015.06.07.png)
 
 ## 📁 Repository Structure
 
