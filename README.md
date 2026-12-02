@@ -95,8 +95,8 @@ The workbook is built on three linked tables:
 
 ## 🖼 Dashboard Screenshots
 
-### Dashboard Overview
-![Dashboard Overview](screenshots/01-dashboard-overview.png)
+### Interactive Dashboard
+![Interactive Dashboard](/Users/nihaljyotinath/Desktop/coffee-sales-analysis-excel/screenshots/Screenshot 2026-12-02 at 14.59.44.png)
 
 ### Sales Trend
 ![Sales Trend](screenshots/02-sales-trend.png)
@@ -106,9 +106,6 @@ The workbook is built on three linked tables:
 
 ### Top 5 Customers
 ![Top 5 Customers](screenshots/04-top-5-customers.png)
-
-### Interactive Dashboard
-![Interactive Dashboard](screenshots/05-interactive-dashboard.png)
 
 ## 📁 Repository Structure
 
