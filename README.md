@@ -99,7 +99,7 @@ The workbook is built on three linked tables:
 ![Dashboard Overview](screenshots/Screenshot%202026-12-02%20at%2014.59.44.png)
 
 ### Sales Trend
-![Sales Trend](screenshots/02-sales-trend.png)
+![Sales Trend](screenshots/Screenshot%202026-12-02%20at%2015.01.33.png)
 
 ### Sales by Country
 ![Country Sales](screenshots/03-country-sales.png)
